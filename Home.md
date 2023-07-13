@@ -1,4 +1,4 @@
-Rudimentary image viewer with configurable keyboard shortcuts to sort images  
+Rudimentary image viewer with configurable keyboard shortcuts to sort images.  Written to quickly organize and sort directories of unsorted and/or duplicated family photos.
 ![image](https://github.com/jeremymatt/image_sorter/assets/32210294/82cb2a65-5521-4d99-99ca-a9592b25fbec)
 
 Instructions:  
