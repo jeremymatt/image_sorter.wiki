@@ -15,4 +15,5 @@ Instructions:
 
 ToDo List:
 1. Replace the current image and hash tracking system with a SQL database.  To reduce load times (as compared to reading lists of files using the os package) images and hashes are currently tracked by storing text files and pickled variables in each image source directory.  For example, the sample images provided in the repository are:  
-![image](https://github.com/jeremymatt/image_sorter/assets/32210294/f2d67a32-b569-4d6e-b601-85e2ea00d1cf)
+![image](https://github.com/jeremymatt/image_sorter/assets/32210294/f2d67a32-b569-4d6e-b601-85e2ea00d1cf)  
+2. Implement as a Raspberry Pi based digital picture frame.
